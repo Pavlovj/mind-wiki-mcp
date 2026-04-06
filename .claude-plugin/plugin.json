@@ -1,0 +1,19 @@
+{
+  "name": "mind-wiki-mcp",
+  "description": "MCP server for mind-wiki — access your personal knowledge wiki from any directory or Claude Desktop. Exposes query, stats, lint, review, and browse tools.",
+  "version": "0.1.0",
+  "author": {
+    "name": "pavlovj",
+    "url": "https://github.com/pavlovj"
+  },
+  "homepage": "https://github.com/pavlovj/mind-wiki-mcp",
+  "repository": "https://github.com/pavlovj/mind-wiki-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mind-wiki",
+    "knowledge-base",
+    "claude-desktop",
+    "second-brain"
+  ]
+}

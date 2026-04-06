@@ -1,0 +1,40 @@
+{
+  "name": "mind-wiki-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for mind-wiki — access your personal knowledge wiki from any directory or client",
+  "author": "Jesaja Pavlovic",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mind-wiki-mcp": "./dist/cli.js"
+  },
+  "main": "./dist/server.js",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "mcp",
+    "mind-wiki",
+    "knowledge-base",
+    "personal-wiki",
+    "claude-code",
+    "claude-desktop",
+    "obsidian",
+    "second-brain"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
